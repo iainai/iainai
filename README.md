@@ -1,6 +1,6 @@
 ## Building AI Agents for Engineering
 
-I develop tools that help engineers build models in Modelica and Simulink, run simulations and check whether a design meets its requirements.
+I develop tools that help engineers model physical systems, run simulations and check whether a design meets its requirements.
 
 ### Modex
 
@@ -18,9 +18,3 @@ In this [Modex demo](https://modexai.io/#demos), I sketch the target speed range
 [![A hand-drawn target for motor speed recovery above the corresponding current trace in Modex](https://modexai.io/assets/workspace-figures-plotting.jpg)](https://modexai.io/#demos)
 
 </details>
-
-### SimuAgent
-
-I built [SimuAgent](https://arxiv.org/abs/2601.05187) to create and edit Simulink models. To measure its performance, I co-developed SimuBench, a benchmark of 5,300 modelling tasks.
-
-We trained Qwen2.5-7B in two stages using reinforcement learning. On the SimuBench test set, SimuAgent’s [success rate](https://arxiv.org/html/2601.05187v1#S3.T2) rose from **25.29% to 51.89%**.
